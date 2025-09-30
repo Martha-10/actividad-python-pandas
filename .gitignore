@@ -1,0 +1,11 @@
+# Ignorar entornos virtuales
+.venv/
+venv/
+
+# Ignorar cachés de Python
+__pycache__/
+*.pyc
+
+# Ignorar configuraciones locales
+.vscode/
+*.env
